@@ -395,7 +395,7 @@ export default function HomePage() {
               variants={fadeUp}
               className="text-[#C8782A] font-semibold text-xs sm:text-sm uppercase tracking-widest mb-4 sm:mb-5 flex items-center gap-2"
             >
-              Canada's Indigenous Job Platform
+              Canada's Dedicated Job Platform for Indigenous Peoples
             </motion.p>
 
             {/* Main Heading */}
@@ -404,9 +404,9 @@ export default function HomePage() {
               className="text-4xl sm:text-6xl lg:text-7xl font-bold text-white leading-tight mb-4 sm:mb-6"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              Your Career
-              <br />
-              <span className="text-[#C8782A]">Starts Here.</span>
+              Indigenous Employment
+<br />
+<span className="text-[#C8782A]">Opportunities Across Canada</span>
             </motion.h1>
 
             {/* Description */}
@@ -414,8 +414,12 @@ export default function HomePage() {
               variants={fadeUp}
               className="text-base sm:text-lg text-white/90 leading-relaxed mb-8 sm:mb-10 max-w-xl"
             >
-              Connecting First Nations, Métis, and Inuit job seekers with
-              inclusive employers across every province and territory in Canada.
+              Aboriginal Jobs Canada is a dedicated employment platform
+for Indigenous Peoples, including First Nations, Inuit,
+and Métis individuals. Our mission is to reduce barriers
+to employment, promote equal employment opportunities,
+and connect Indigenous job seekers with inclusive employers
+across Canada.
             </motion.p>
 
             {/* Search Bar */}
