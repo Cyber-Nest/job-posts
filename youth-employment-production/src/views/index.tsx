@@ -432,7 +432,7 @@ export default function HomePage() {
               className="inline-flex items-center gap-2 bg-blue-100/70 border border-blue-200/80 text-blue-700 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full mb-4 w-fit"
             >
               <span>🇨🇦</span>
-              <span>Canada’s Youth & Student Job Network</span>
+              <span>Canada’s Youth Employment Network | Ages 15–30</span>
             </motion.div>
             <motion.h1
               variants={fadeUp}
@@ -447,9 +447,11 @@ export default function HomePage() {
               variants={fadeUp}
               className="text-base sm:text-lg text-gray-600 leading-relaxed mb-6 max-w-xl"
             >
-              Bringing young Canadians and inclusive employers together. Search
-              thousands of verified student, summer, and entry-level jobs across
-              every province and territory.
+              Connecting youth aged 15–30, including vulnerable youth
+and young people facing barriers to employment, with
+inclusive employers across Canada. Explore student,
+summer, part-time, full-time, and entry-level job opportunities
+in every province and territory.
             </motion.p>
 
             {/* Search Bar */}
