@@ -655,6 +655,74 @@ in every province and territory.
           </div>
         </motion.section>
       )}
+       
+{/* Vulnerable Youth Employment Section */}
+<section className="bg-blue-50 py-12 lg:py-16 border-y border-blue-100">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div className="text-center mb-10">
+      <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+        Supporting Vulnerable Youth Aged 15–30 Across Canada
+      </h2>
+
+      <p className="text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        Youth Employment Canada aims to promote inclusive employment
+        opportunities for young people aged 15–30, with particular
+        attention to vulnerable youth and those experiencing barriers
+        to entering or remaining in the workforce.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+      {[
+        "Youth with disabilities",
+        "Indigenous youth",
+        "Youth experiencing financial hardship",
+        "Youth facing barriers to employment",
+        "Youth not in employment, education or training",
+        "Youth from rural and remote communities",
+        "Newcomer and racialized youth",
+        "Youth with limited work experience",
+        "Youth experiencing homelessness or housing insecurity",
+      ].map((group) => (
+        <div
+          key={group}
+          className="flex items-center gap-3 bg-white rounded-xl border border-blue-100 p-5"
+        >
+          <CheckCircle
+            size={20}
+            className="text-blue-600 flex-shrink-0"
+          />
+          <span className="text-gray-700 font-medium">
+            {group}
+          </span>
+        </div>
+      ))}
+    </div>
+
+    <p className="text-center text-gray-600 mt-8 max-w-3xl mx-auto">
+      We encourage employers to adopt inclusive recruitment
+      practices, remove unnecessary employment barriers,
+      and provide fair consideration to qualified applicants
+      from diverse backgrounds.
+    </p>
+
+    <div className="flex flex-wrap justify-center gap-4 mt-8">
+      <Link to="/jobs">
+        <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+          Explore Job Opportunities
+        </Button>
+      </Link>
+
+      <Link to="/contact">
+        <Button variant="outline">
+          Contact Our Team
+        </Button>
+      </Link>
+    </div>
+
+  </div>
+</section>
 
       {/* ── 2. DUAL CTA SPLIT ───────────────────────────────────────────────── */}
       <section className="bg-white py-16 lg:py-20">
