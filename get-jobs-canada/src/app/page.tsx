@@ -381,7 +381,7 @@ export default function HomePage() {
                   CANADA NATIONWIDE
                 </span>
                 <span className="text-xs font-semibold text-slate-200 leading-none">
-                  All-Inclusive Job & Employer Hub
+                  Inclusive Employment for All
                 </span>
               </motion.div>
 
@@ -398,7 +398,7 @@ export default function HomePage() {
                 variants={fadeUp}
                 className="text-slate-600 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl font-medium"
               >
-                From Toronto to Vancouver, Calgary to Halifax — GetJobsCanada connects job seekers with verified Canadian employers across all 10 provinces & territories.
+                GetJobsCanada is an inclusive employment platform connecting Canadian employers with job seekers across all 10 provinces and 3 territories, with a special focus on underrepresented groups, including newcomers to Canada, persons with disabilities, and asylum claimants (refugee claimants) authorized to work in Canada.
               </motion.p>
 
               {/* Sleek Floating Search Console */}
@@ -595,6 +595,75 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      
+{/* Inclusive Employment Section */}
+<section className="bg-emerald-50 border-y border-emerald-200 py-12">
+  <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-10">
+
+    <div className="text-center mb-8">
+      <h2 className="text-3xl font-extrabold text-slate-900 mb-4">
+        Inclusive Employment for Underrepresented Groups
+      </h2>
+
+      <p className="text-slate-600 max-w-3xl mx-auto">
+        GetJobsCanada is committed to promoting equal
+        employment opportunities and reducing barriers
+        to employment across Canada.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+      <div className="bg-white rounded-2xl border border-emerald-200 p-6 shadow-sm">
+        <Globe size={32} className="text-emerald-600 mb-4" />
+        <h3 className="text-xl font-bold text-slate-900 mb-3">
+          Newcomers to Canada
+        </h3>
+        <p className="text-slate-600 mb-4">
+          Helping newcomers explore employment opportunities,
+          overcome employment barriers and build successful
+          careers in Canada.
+        </p>
+        <Link href="/jobs" className="text-emerald-700 font-bold">
+          Explore Job Opportunities →
+        </Link>
+      </div>
+
+      <div className="bg-white rounded-2xl border border-emerald-200 p-6 shadow-sm">
+        <Users size={32} className="text-emerald-600 mb-4" />
+        <h3 className="text-xl font-bold text-slate-900 mb-3">
+          Persons with Disabilities
+        </h3>
+        <p className="text-slate-600 mb-4">
+          Promoting inclusive recruitment, accessible
+          employment opportunities and equal participation
+          in the Canadian workforce.
+        </p>
+        <Link href="/jobs" className="text-emerald-700 font-bold">
+          Explore Job Opportunities →
+        </Link>
+      </div>
+
+      <div className="bg-white rounded-2xl border border-emerald-200 p-6 shadow-sm">
+        <HeartHandshake size={32} className="text-emerald-600 mb-4" />
+        <h3 className="text-xl font-bold text-slate-900 mb-3">
+          Asylum Claimants
+        </h3>
+        <p className="text-slate-600 mb-4">
+          Supporting asylum claimants (refugee claimants)
+          who are legally authorized to work in Canada
+          in finding employment opportunities.
+        </p>
+        <Link href="/jobs" className="text-emerald-700 font-bold">
+          Explore Job Opportunities →
+        </Link>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
 
       {/* ── SEARCH RESULTS SECTION ────────────────────────────────────────── */}
       <AnimatePresence>
